@@ -10,3 +10,7 @@ https://bjw2166-droid.github.io/shirakawago-trip-2026/
 ## 2026-11-30 update
 
 Added two-person KRW expense tracking with totals, editing, undo and JSON backup. Updated the itinerary to the supplied reserved bus times (Dec 12 09:50–12:30; Dec 13 09:25–12:15) and a first-night Nagoya stay. No ticket images, QR codes or passenger identifiers are deployed.
+
+## 2026-12-01 update
+
+Registered ibis Styles Nagoya for the first night. Added eleven nearby shopping, convenience, cafe, dining and sightseeing choices with official sources, operating hours and hotel-origin walking directions. Night/morning filters and an early checkout reminder connect to the reserved morning bus. Existing expenses and personal plans are preserved.
