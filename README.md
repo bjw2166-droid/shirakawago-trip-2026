@@ -14,3 +14,7 @@ Added two-person KRW expense tracking with totals, editing, undo and JSON backup
 ## 2026-12-01 update
 
 Registered ibis Styles Nagoya for the first night. Added eleven nearby shopping, convenience, cafe, dining and sightseeing choices with official sources, operating hours and hotel-origin walking directions. Night/morning filters and an early checkout reminder connect to the reserved morning bus. Existing expenses and personal plans are preserved.
+
+## 2026-12-01 schedule simplification
+
+Removed the introductory slogan and redundant home banners. Put day tabs first, reduced expenses and nearby discovery to compact buttons, and simplified empty schedule cards while retaining completion, editing and directions.
